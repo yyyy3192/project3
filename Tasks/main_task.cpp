@@ -17,11 +17,11 @@
 uint32_t tick = 0;
 uint8_t can_tx_data[8];
 GM6020 motor(1);
-PidParams motor_angle_params = { .kp = 38.7f, .ki = 0.01f, .kd = 1.0f };
+PidParams motor_angle_params = { .kp = 38.75f, .ki = 0.005f, .kd = 1.0f };
 PidParams motor_current_params = { .kp = 0.052f, .ki = 0.005f, .kd = 0.6f };
 PidData motor_pid_angle = { 0 };
 PidData motor_pid_current = { 0 };
-float desired_angle = 4000.0f;  // 大约在中间位置
+float desired_angle = 4000.0f;  
 float rx_angle = 0.0f;
 float desired_current = 0.0f;
 float normalize_angle(float angle);
